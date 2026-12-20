@@ -3,16 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ZANKO — زانكو · لعبة تصويب 3D</title>
-<meta http-equiv="refresh" content="0;url=zanko-game.html">
-<script>location.replace('zanko-game.html');</script>
-<style>
-html,body{margin:0;height:100%;background:#0b0e14;color:#ffd23f;
- font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
- display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
-b{font-size:34px;letter-spacing:3px}
-span{color:#9fb4d8;font-size:13px}
-</style>
+<title>ZANKO — زانكو</title>
+<meta name="theme-color" content="#141a2e">
+<link rel="manifest" href="manifest.webmanifest">
+<style>html,body{margin:0;height:100%;background:#141a2e;color:#ffd23f;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;display:grid;place-items:center;text-align:center}
+h1{font-size:34px;letter-spacing:3px;margin:0 0 8px}
+p{color:#cfd6e8;font-size:15px;margin:0 0 18px}
+a{display:inline-block;padding:12px 26px;border-radius:12px;background:#ffd23f;color:#141a2e;font-weight:800;text-decoration:none;font-size:17px}</style>
 </head>
-<body><b>ZANKO</b><span>بتحميل اللعبة…</span></body>
+<body>
+<div>
+<h1>ZANKO</h1>
+<p>زانكو · بتحمّل…</p>
+<a href="zanko-game2.html">ابدأ اللعب</a>
+</div>
+<script>location.replace('zanko-game2.html'+location.search+location.hash);</script>
+</body>
 </html>
